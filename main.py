@@ -15,7 +15,7 @@ while not game_over:
     print(f"Total life left is {lives}/6")
     guess = input("Guess a letter: ").lower()
     if guess in correct_letters:
-        print(f"The letter {guess} is already guessed")
+        print(f"The letter {guess} is already guessed ")
     display = ""
 
     for letter in chosen_word:
